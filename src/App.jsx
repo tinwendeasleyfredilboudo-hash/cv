@@ -356,8 +356,13 @@ export default function App() {
             ILBOUDO FRED
           </h1>
 
+          {/* Signature Tagline */}
+          <p className="hero-stagger mt-3 font-serif italic text-xl sm:text-2xl md:text-3xl text-creme/85 tracking-wide">
+            Fred, homme aux multiples facettes
+          </p>
+
           {/* Gold Serif Italic Title */}
-          <p className="hero-stagger mt-4 font-serif italic text-2xl sm:text-3xl md:text-4xl text-or">
+          <p className="hero-stagger mt-2 font-serif italic text-2xl sm:text-3xl md:text-4xl text-or">
             Entrepreneur dans la création de SaaS
           </p>
 
